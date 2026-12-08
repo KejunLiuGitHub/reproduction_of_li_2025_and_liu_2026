@@ -2,7 +2,7 @@
 
 This repository contains our attempts to reproduce selected interfacial-chemistry results from [Li et al. (2025)](https://doi.org/10.1038/s41467-025-59712-3) and [Liu et al. (2026)](https://doi.org/10.5194/acp-26-9357-2026). We have not reproduced the reported reaction behaviour or obtained converged free-energy barriers. **Our lack of reproduction does not show that either paper is incorrect.**
 
-**Collaborators taking over the project should start with [HANDOFF.md](HANDOFF.md).** It gives the current evidence state, data-transfer checklist, verification commands and scoped work packages.
+**Download inputs, outputs and raw trajectories from the [8 December data release](https://github.com/KejunLiuGitHub/reproduction_of_li_2025_and_liu_2026/releases/tag/raw-data-2026.12.08).** The [Simulation files and trajectory index](docs/TRAJECTORIES.md) lists the files, saved time range and frame count per case, and links to an offline 3D viewer. [HANDOFF.md](HANDOFF.md) records evidence and remaining work.
 
 The public materials do not include all files needed to replay the reported trajectories. Li et al. provide selected coordinates and figure data in their [Zenodo workbook](https://zenodo.org/records/15253851). Liu et al. make their data [available on request](https://acp.copernicus.org/articles/26/9357/2026/), but their [supplement](https://acp.copernicus.org/articles/26/9357/2026/acp-26-9357-2026-supplement.pdf) does not specify the positions or force constants of the metadynamics walls. Where files were unavailable, we reconstructed the setup and recorded the differences.
 
@@ -45,7 +45,7 @@ python tools/fetch_data.py --dataset liu2026
 python tools/reproduce_liu_case.py --case frame_ic_1 --out results/liu_frame_ic_1
 ```
 
-The [Li data release](https://github.com/KejunLiuGitHub/reproduction_of_li_2025_and_liu_2026/releases/tag/v2026.11.19) contains 46 saved trajectories, including smoke runs, in a 122.5 MB archive. The [Liu data release](https://github.com/KejunLiuGitHub/reproduction_of_li_2025_and_liu_2026/releases/tag/liu2026-v2026.11.19) is 67.5 MB compressed (199.1 MB unpacked) and contains selected unbiased and guided trajectories, the four-arm proton-location comparison, and three complete archived metadynamics CV/bias histories. Full metadynamics XYZ histories and larger supporting collections are listed in the on-request catalogue.
+The [Li data release](https://github.com/KejunLiuGitHub/reproduction_of_li_2025_and_liu_2026/releases/tag/v2026.11.19) contains 46 saved trajectories, including smoke runs, in a 122.5 MB archive. The [Liu data release](https://github.com/KejunLiuGitHub/reproduction_of_li_2025_and_liu_2026/releases/tag/liu2026-v2026.11.19) is 67.5 MB compressed (199.1 MB unpacked) and contains selected unbiased and guided trajectories, the four-arm proton-location comparison, and three complete archived metadynamics CV/bias histories. The [8 December update](docs/TRAJECTORIES.md#download-simulation-files) provides the full saved interface metadynamics XYZ histories and additional raw calculation records.
 
 Both download commands check archive and individual-file SHA-256 values. The two studies have separate atom mappings, data manifests and analyses. See [Li reproduction instructions](docs/REPRODUCE.md) and [Liu reproduction instructions](docs/LIU2026_REPRODUCE.md).
 
@@ -53,7 +53,7 @@ Both download commands check archive and individual-file SHA-256 values. The two
 
 `campaign/` holds the scientific analysis code and selected input records. `data/` contains case manifests; large files are downloaded from Releases. `metadata/` records checksums and provenance. `docs/` describes the calculations, results and omitted material.
 
-Release `v2026.11.19` includes two Li running-control snapshots through 2.930 and 3.100 ps on 19 November 2026. A later read-only verification found both controls complete at 5 ps; their new files await the Release update described in [HANDOFF.md](HANDOFF.md). The Liu record includes five complete 3 ps first segments from an unfinished 5 ps protocol. These coverage limits are retained in the case descriptions. Larger historical files can be requested using the identifiers in [the catalogue](docs/ADDITIONAL_RESULTS.md).
+Release `v2026.11.19` includes two Li running-control snapshots through 2.930 and 3.100 ps on 19 November 2026. The [8 December release](docs/TRAJECTORIES.md#li-original-coordinate-controls) supplies the full 5 ps files for both controls. The Liu record includes five complete 3 ps first segments from an unfinished 5 ps protocol. These coverage limits are retained in the case descriptions. Larger historical files can be requested using the identifiers in [the catalogue](docs/ADDITIONAL_RESULTS.md).
 
 A supplementary archive of [collaborator ORCA transition-state calculations](data/collaborator-orca-2026-12-08/README.md) contains static DFT inputs, outputs and starting Hessians.
 

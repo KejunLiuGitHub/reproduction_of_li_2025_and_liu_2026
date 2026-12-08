@@ -1,10 +1,10 @@
 # Collaboration handoff
 
-**Status:** 22 November 2026
+**Data release updated:** 8 December 2026
 
 This repository contains our attempts to reproduce selected interfacial-chemistry results from Li et al. (2025) and Liu et al. (2026). We have not reproduced the reported reaction behaviour or obtained converged free-energy barriers. Our results come from reconstructed setups and do not show that either paper is incorrect.
 
-Automatic follow-up was stopped on 20 November. No new calculations were started for this handoff; any continuation needs a separate decision. The downloadable Releases are still dated 19 November. Since then, both Li original-coordinate controls have finished, but their complete files have not yet been added to a new Release. `metadata/HANDOFF_STATUS.json` records their status and hashes.
+Automatic follow-up was stopped on 20 November. No new calculations were started for this handoff; any continuation needs a separate decision. The [8 December trajectory index](docs/TRAJECTORIES.md) links the two complete Li controls, Liu interface metadynamics XYZ and raw replication records. `metadata/HANDOFF_STATUS.json` preserves the 22 November verification and original hashes.
 
 ## 1. Documents and data
 
@@ -22,7 +22,6 @@ The public package contains the analysis code, case manifests, selected inputs, 
 
 The current maintainer should also supply:
 
-- Complete files for Li jobs **8572577 and 8572578**, or access to collection `li2025_hbcontrol_20261118/` in the working archive.
 - Any additional collection needed for a chosen task, with its manifest and hashes.
 - Working-archive or HPC access if new production calculations are planned. Credentials and private notes are transferred separately, never through this repository.
 - A fresh scheduler and remote-write check immediately before any submission, cancellation or replacement. The queue status recorded here is historical.
@@ -79,21 +78,13 @@ A read-only server check at **2026-11-22 19:29:27 UTC+08:00** gave the following
 
 Each run has 5000 MD steps, 5001 converged SCFs with no failures, 5001 finite energy rows and a final step-5000 restart. These checks confirm numerical completeness and the distance statistics above. Bond assignment still requires structural review: the current records have `structural_verdict: null` and `human_review: PENDING`.
 
-The verification summary, scheduler receipt and original technical checks are in `evidence/li2025_controls_20261122/`. The 19 November Li Release still contains the older 294-frame and 311-frame prefixes. Keep that Release and its manifest unchanged; publish the complete files as a new snapshot.
+The verification summary, scheduler receipt and original technical checks are in `evidence/li2025_controls_20261122/`. The 19 November Li Release retains its 294-frame and 311-frame prefixes. The [8 December release](docs/TRAJECTORIES.md#li-original-coordinate-controls) supplies both complete 501-frame runs.
 
 ## 4. Next work
 
-### WP1 — Release the complete Li controls
+### WP1 — Complete Li control release
 
-No new simulation is needed. Use collection `li2025_hbcontrol_20261118/`, jobs 8572577/8572578 and the hashes in `metadata/HANDOFF_STATUS.json`.
-
-1. Transfer the complete XYZ, energy, stdout, final restart, input, coordinates, run record, `CHECKS.json` and distance-analysis files.
-2. Check their hashes before editing any public manifest.
-3. Create a new dataset snapshot with 501 frames and steps 0–5000 for both cases.
-4. Update `data/DATASETS.json`, `metadata/DATA_FILES.json`, the transfer records and the relevant documentation together. Preserve the old Release and its regression references.
-5. Add full-trajectory replay checks and publish a new Release with archive and per-file SHA-256 records.
-
-**Validation:** a clean checkout downloads both complete trajectories, all hashes pass and both replays report 501 frames. The old Release remains available unchanged.
+Published on 8 December. The [controls index](docs/TRAJECTORIES.md#li-original-coordinate-controls) links the complete 501-frame XYZ, raw outputs, inputs and replay manifest. Both existing replays passed with the complete files.
 
 ### WP2 — Finish the Li three-arm comparisons
 

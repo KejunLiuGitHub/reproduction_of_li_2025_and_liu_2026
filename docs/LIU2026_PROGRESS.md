@@ -4,7 +4,7 @@ Our calculations have not yet reproduced unbiased interfacial C–S formation fr
 
 The calculations did produce short C–S distances under applied restraints and retention of short distances after controlled proton placement. These are useful observations about the prepared configurations, and do not complete the reproduction target.
 
-The final sampling record is the stop on 10 November 2026, reviewed on 11 November. The selected archive combines complete saved trajectories for the chosen dynamical tests with the archived collective-variable and bias histories of three stopped metadynamics chains. It contains retained short-distance states, controls without retention, and unfinished experiments. Full metadynamics coordinate trajectories and other unselected collections are described in the additional-results catalogue.
+The final sampling record is the stop on 10 November 2026, reviewed on 11 November. The selected archive combines complete saved trajectories for the chosen dynamical tests with the archived collective-variable and bias histories of three stopped metadynamics chains. It contains retained short-distance states, controls without retention, and unfinished experiments. The [8 December trajectory index](TRAJECTORIES.md#liu-stopped-interface-metadynamics-chains) links the full saved metadynamics coordinate files.
 
 ## Target and molecular model
 
@@ -30,7 +30,7 @@ These are three histories from the same RC preparation lineage, not three indepe
 
 The component distances explain why elapsed metadynamics time alone was a poor measure of progress: the algebraic coordinate changed substantially while the designated solvent contact became long and S–C remained outside the short-distance region. This identifies a sampling problem worth investigating. It does not establish that a narrower wall or a different coordinate would recover the paper's mechanism.
 
-The planned sampling and converged free-energy comparison were not completed. No barrier from these chains is presented as a reproduction of 0.6 kcal/mol. The public selection retains the complete locally archived COLVAR/HILLS histories and the actual input records, **not the full coordinate trajectories of these three chains**. Segment-boundary overlaps remain in the original files and must be handled explicitly when counting unique times.
+The planned sampling and converged free-energy comparison were not completed. No barrier from these chains is presented as a reproduction of 0.6 kcal/mol. The 19 November selection retains the archived COLVAR/HILLS histories and selected inputs. The [8 December archive](TRAJECTORIES.md#liu-stopped-interface-metadynamics-chains) adds the eight raw XYZ segments. Segment-boundary overlaps remain in the original files and must be handled explicitly when counting unique times.
 
 ## Unbiased trajectories from reactant-like starts
 

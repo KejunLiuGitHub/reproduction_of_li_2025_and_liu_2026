@@ -1,0 +1,66 @@
+{
+  "schema": "li2025_selected_datasets/v1",
+  "snapshot_date": "2026-12-08",
+  "cases": {
+    "r1150_original": {
+      "id": "r1150_original",
+      "label": "r1150_original",
+      "job_id": "8572577",
+      "trajectory": "li2025-complete-controls/li2025_hbcontrol_20261118/production_v1/runs/r1150_original/r1150_original-pos-1.xyz",
+      "energy": "li2025-complete-controls/li2025_hbcontrol_20261118/production_v1/runs/r1150_original/r1150_original-1.ener",
+      "input": "li2025-complete-controls/li2025_hbcontrol_20261118/production_v1/runs/r1150_original/r1150_original.inp",
+      "coordinates": "li2025-complete-controls/li2025_hbcontrol_20261118/production_v1/runs/r1150_original/r1150_original.xyz",
+      "box_angstrom": [
+        15.0,
+        15.0,
+        30.0
+      ],
+      "biased": false,
+      "history": "Selected Li Figure6b simulation; public snapshot and any metadynamics/restraint preparation history are retained. See docs/PROGRESS.md and archived manifests.",
+      "status": "ARCHIVED_COMPLETE_5PS",
+      "coverage": {
+        "frames": 501,
+        "first_step": 0,
+        "last_step": 5000,
+        "incomplete_tail_lines": 0
+      },
+      "sha256": {
+        "trajectory": "27b998e5d2dc0c771d97d796be0b612df1c47bbac9118406511b871857018d9d",
+        "energy": "bf6a41e1a3d7f2a98543955b6ba502866d7fe01e10a5dca9d6583563e98e8faa",
+        "input": "97ffd0eff77418f6b110516f585efa69c7923aa5a717770f84c6d730c4cd53ed",
+        "coordinates": "5e1b93a126e25373541c1a71f0c11c58987aeb1ef19af65d7c8ddd79c91c7b61"
+      },
+      "prepared_under_bias": true
+    },
+    "r2200_original": {
+      "id": "r2200_original",
+      "label": "r2200_original",
+      "job_id": "8572578",
+      "trajectory": "li2025-complete-controls/li2025_hbcontrol_20261118/production_v1/runs/r2200_original/r2200_original-pos-1.xyz",
+      "energy": "li2025-complete-controls/li2025_hbcontrol_20261118/production_v1/runs/r2200_original/r2200_original-1.ener",
+      "input": "li2025-complete-controls/li2025_hbcontrol_20261118/production_v1/runs/r2200_original/r2200_original.inp",
+      "coordinates": "li2025-complete-controls/li2025_hbcontrol_20261118/production_v1/runs/r2200_original/r2200_original.xyz",
+      "box_angstrom": [
+        15.0,
+        15.0,
+        30.0
+      ],
+      "biased": false,
+      "history": "Selected Li Figure6b simulation; public snapshot and any metadynamics/restraint preparation history are retained. See docs/PROGRESS.md and archived manifests.",
+      "status": "ARCHIVED_COMPLETE_5PS",
+      "coverage": {
+        "frames": 501,
+        "first_step": 0,
+        "last_step": 5000,
+        "incomplete_tail_lines": 0
+      },
+      "sha256": {
+        "trajectory": "3a9b744b3cfbbf61b23ddd3a5678a81b7b485306df15ac12c3c7d2a3ca8f2985",
+        "energy": "e463429e1a55b9518a46c9d5e7ca5907eb7d9482187ab337dba4f8321a8a36b6",
+        "input": "ea7c00a902dde2dc598bd7979383e5300e17a2e77d9c9879958dde9a0828d02d",
+        "coordinates": "d21984232c1a00e1baf2087b0cd1f61bfe87370a662e1ec18b1071b06580f26b"
+      },
+      "prepared_under_bias": true
+    }
+  }
+}

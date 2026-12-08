@@ -33,7 +33,7 @@ The original controls in this Release are live snapshots captured on 19 November
 
 ## Omitted
 
-Wavefunctions, redundant restart backups, duplicate dry-runs, operating-system caches, the separate unregistered static branch and full verbose stdout are omitted. The traces are explicitly labelled **EXCERPT_NOT_FULL_LOG** and carry original-log or captured-prefix hashes. SSH connection warnings have been removed from these derived traces; the original-log and captured-prefix hashes are preserved. They support inspection of the recorded run but do not replace full stdout for every historical diagnostic. Full verbose logs remain in the working archive.
+Wavefunctions, redundant restart backups, duplicate dry-runs, operating-system caches, the separate unregistered static branch and full verbose stdout are omitted. The traces are explicitly labelled **EXCERPT_NOT_FULL_LOG** and carry original-log or captured-prefix hashes. SSH connection warnings have been removed from these derived traces; the original-log and captured-prefix hashes are preserved. They support inspection of the recorded run but do not replace full stdout for every historical diagnostic. The [8 December data release](TRAJECTORIES.md#download-simulation-files) provides full CP2K logs and simulation files for the public Li dynamics.
 
 The author workbook and paper PDFs are obtained from their original sources. No email, credentials, unrelated project data or private collaboration notes are included.
 

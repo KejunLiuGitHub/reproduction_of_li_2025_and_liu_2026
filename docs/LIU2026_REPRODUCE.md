@@ -1,5 +1,7 @@
 # Recalculate the Liu trajectory descriptors
 
+The [simulation file index](TRAJECTORIES.md) provides raw XYZ segments and input/output archives for the published Liu dynamics and their preparation. The instructions below replay the 19 November analysis selection.
+
 The Liu calculations use a 394-atom water slab in a 17 × 17 × 47 Å periodic cell. They are a separate system from the 296-atom Li calculations. The selected trajectories and their preparation histories are listed in `data/LIU2026_DATASETS.json`.
 
 After obtaining the Liu data package, list the available trajectory identifiers:

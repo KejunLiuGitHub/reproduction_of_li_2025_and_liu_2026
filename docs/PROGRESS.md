@@ -2,9 +2,9 @@
 
 Our calculations have not yet established a reproduction of the reported interfacial reaction and free-energy results. This does not show that the published results are incorrect. The authors' [public Zenodo workbook](https://zenodo.org/records/15253851) provides selected molecular coordinates and figure data, but not the complete original CP2K/PLUMED production inputs, restart states or HILLS histories. The calculations here use the published methods and coordinates, with run-specific choices reconstructed where those original files are unavailable.
 
-We have obtained short-C–S states in interfacial metadynamics and followed two of these states for 5 ps after removing the bias. We have **not yet reproduced unbiased interfacial C–S formation starting from separated reactants**. The two original-coordinate controls have since completed 5 ps; the next steps are to publish their complete files and compare all three arms over full and fixed windows.
+We have obtained short-C–S states in interfacial metadynamics and followed two of these states for 5 ps after removing the bias. We have **not yet reproduced unbiased interfacial C–S formation starting from separated reactants**. The two original-coordinate controls have since completed 5 ps; the [complete files](TRAJECTORIES.md#li-original-coordinate-controls) are now public. The full comparison of all three arms over fixed windows remains open.
 
-Completed-run results and the matched-window comparison below were compiled on **19 November 2026 at 21:06:23 UTC+08:00**. Release `v2026.11.19` includes later running-control snapshots. A read-only verification on 22 November found both controls complete; [HANDOFF.md](../HANDOFF.md) records that later status and the pending data-release work. The matched-window comparison below remains the 19 November analysis until the full three-arm comparison is published. The archive selection manifest records its contents and omissions; `metadata/DATA_FILES.json` records the files and hashes in the current Release.
+Completed-run results and the matched-window comparison below were compiled on **19 November 2026 at 21:06:23 UTC+08:00**. Release `v2026.11.19` includes later running-control snapshots. A read-only verification on 22 November found both controls complete; [HANDOFF.md](../HANDOFF.md) records that later status and the subsequent data release. The matched-window comparison below remains the 19 November analysis until the full three-arm comparison is published. The archive selection manifest records its contents and omissions; `metadata/DATA_FILES.json` records the files and hashes in the current Release.
 
 ## System and calculation
 
@@ -76,7 +76,7 @@ Two unrotated controls complete the original/donor/reverse comparison. They use 
 | 8572577, R1150 original | 501 frames, 0–5 ps | 3.5548 / 2.7181 / 3.7815 | 0/501 |
 | 8572578, R2200 original | 501 frames, 0–5 ps | 3.3733 / 2.5182 / 3.0436 | 0/501 |
 
-Both jobs ended normally with technical checks PASS, 5001 converged SCFs and complete energy and restart records. These are numerical-completeness and distance observations; structural verdict and human structure review remain pending. The complete assets are in the working archive and await the new Release described in [HANDOFF.md](../HANDOFF.md). Release `v2026.11.19` retains the older prefixes.
+Both jobs ended normally with technical checks PASS, 5001 converged SCFs and complete energy and restart records. These are numerical-completeness and distance observations; structural verdict and human structure review remain pending. The complete files are in the [8 December Release](TRAJECTORIES.md#li-original-coordinate-controls). Release `v2026.11.19` retains the older prefixes.
 
 The earlier matched-window comparison uses the first 2570/2720 fs of the released original-control trajectories:
 
