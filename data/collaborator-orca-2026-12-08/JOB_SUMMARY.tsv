@@ -1,0 +1,22 @@
+output_path	job	formula	charge	multiplicity	orbital_basis	orca_version	optimization_converged	terminated_normally	imaginary_mode_count	imaginary_frequencies_cm-1	final_electronic_energy_hartree
+optimized-species/10.out	Opt + Freq	C2H4O2	0	1	def2-TZVPP	6.1.1	yes	yes	0		-229.044488156994
+optimized-species/11-Cr.out	Opt + Freq	C2H4O5S	-1	2	ma-def2-TZVPP	6.1.1	yes	yes	0		-853.031581735840
+optimized-species/11.out	Opt + Freq	C2H5O5S	-1	1	ma-def2-TZVPP	6.1.1	yes	yes	0		-853.685080651869
+optimized-species/12.out	Opt + Freq	C2H3O8S2	-2	2	ma-def2-TZVPP	6.1.1	yes	yes	0		-1476.446296618777
+optimized-species/12O-.out	Opt + Freq	C2H2O8S2	-3	2	ma-def2-TZVPP	6.1.1	yes	yes	0		-1475.960177630440
+optimized-species/13.out	Opt + Freq	CHO4S	-1	1	ma-def2-TZVPP	6.1.1	yes	yes	0		-737.929672344969
+optimized-species/19.out	Opt + Freq	C2H4O5S	-1	2	ma-def2-TZVPP	6.1.1	yes	yes	0		-853.025590905545
+optimized-species/20.out	Opt + Freq	C2H4O5S	-1	2	ma-def2-TZVPP	6.1.1	yes	yes	0		-853.044081374853
+optimized-species/9O-.out	Opt + Freq	C2H2O8S2	-3	2	ma-def2-TZVPP	6.1.1	yes	yes	0		-1475.976353184617
+optimized-species/HMS-radical.out	Opt + Freq	CH2O4S	-1	2	ma-def2-TZVPP	6.1.1	yes	yes	0		-738.489618968349
+optimized-species/HMS.out	Opt + Freq	CH3O4S	-1	1	ma-def2-TZVPP	6.1.1	yes	yes	0		-739.149273175231
+optimized-species/MeO-radical.out	Opt + Freq	CH3O	0	2	def2-TZVPP	6.1.1	yes	yes	0		-115.050699715017
+optimized-species/SA-radical.out	Opt + Freq	C2H2O5S	-1	2	ma-def2-TZVPP	6.1.1	yes	yes	0		-851.848551499099
+optimized-species/SA.out	Opt + Freq	C2H3O5S	-1	1	ma-def2-TZVPP	6.1.1	yes	yes	0		-852.510276763613
+optimized-species/SO3-r.out	Opt + Freq	O3S	-1	2	ma-def2-TZVPP	6.1.1	yes	yes	0		-623.982320791604
+optimized-species/SO32-.out	Opt + Freq	O3S	-2	1	ma-def2-TZVPP	6.1.1	yes	yes	0		-624.124503994986
+transition-states/5-TSopt.out	OptTS + Freq	C3H7O9S2	-2	2	ma-def2-TZVPP	6.1.1	yes	yes	1	-928.87	-1592.151655301748
+transition-states/9-2TSopt.out	OptTS + Freq	C2H2O8S2	-3	2	ma-def2-TZVPP	6.1.1	yes	yes	1	-177.59	-1475.951335616858
+transition-states/HMS-TSopt.out	OptTS + Freq	C2H6O5S	-1	2	ma-def2-TZVPP	6.1.1	yes	yes	1	-1001.17	-854.197092892930
+transition-states/MeOH-TSopt.out	OptTS + Freq	C2H7O2	0	2	def2-TZVPP	6.1.1	yes	yes	1	-945.56	-230.769449456097
+transition-states/SAradical-TSopt.out	OptTS + Freq	C3H6O6S	-1	2	ma-def2-TZVPP	6.1.1	yes	yes	1	-1595.06	-967.561911525302

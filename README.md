@@ -55,6 +55,8 @@ Both download commands check archive and individual-file SHA-256 values. The two
 
 Release `v2026.11.19` includes two Li running-control snapshots through 2.930 and 3.100 ps on 19 November 2026. A later read-only verification found both controls complete at 5 ps; their new files await the Release update described in [HANDOFF.md](HANDOFF.md). The Liu record includes five complete 3 ps first segments from an unfinished 5 ps protocol. These coverage limits are retained in the case descriptions. Larger historical files can be requested using the identifiers in [the catalogue](docs/ADDITIONAL_RESULTS.md).
 
+A supplementary archive of [collaborator ORCA transition-state calculations](data/collaborator-orca-2026-12-08/README.md) contains static DFT inputs, outputs and starting Hessians.
+
 ## Citation and reuse
 
 Cite the original papers when discussing their methods or conclusions, and this repository when using these calculations. Li starting coordinates derive from the authors' [Zenodo dataset](https://zenodo.org/records/15253851). Article PDFs and the author workbook are obtained from their original sources. [Reuse notes](REUSE.md) describe attribution.
